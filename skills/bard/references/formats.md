@@ -39,7 +39,9 @@ Structure is chosen in `references/structures.md`; these are format conventions 
 |---|---|
 | Blog post or essay | Headline promises the question, not the answer. Subheads at structure beats for skimmers. |
 | Case study | Include the before and after numbers in a callout. Get the customer's approval on quotes. |
-| Incident or project story | Keep it blameless. Put the timeline in an appendix so the narrative can compress time. Link the formal postmortem. |
+| Speech or toast | Register: funny, funny, true. Laughs carry it; one sincere line near the end, then the callback. |
+| Eulogy | Register: earnest, with one moment of lightness, usually a story that shows who the person was. |
+| Incident or project story | Register: earnest, with one line of human feeling at the low point or the turn. Keep it blameless. Put the timeline in an appendix so the narrative can compress time. Link the formal postmortem. |
 | All-hands or team update (spoken) | Keep it under 3 minutes unless the slot is given. End with what changes for the listener. |
 | Memoir or personal essay | First person; present tense for the key scene can add immediacy. The reflection must be earned by the scene. |
 | Fiction or lore | Establish the world's rules early and keep them; the audience learns the world as the character does. |

@@ -38,6 +38,15 @@ Then deliver the context the opening made them want. Cut any sentence before the
 
 A **scene** happens at a specific time and place, with people doing and saying things. **Summary** compresses time. Use scenes for the inciting moment, the turning point, and the low point; use summary for everything between. A piece that is all summary is a report. A piece that is all scene is exhausting and long.
 
+## Rhythm: plot and feeling
+
+*Prevents: a chronology that is accurate but means nothing, or a sermon with no events in it.*
+
+- **Plot, then how you feel about it.** *(Ira Glass's habitual note, as relayed by Mike Birbiglia.)* After a scene or a turn of events, give a line or two on what it meant to the teller or the character, then move on. Reflection that runs longer than the scene it follows is a sermon.
+- **Choose the dominant register; make the other one rare.** A funny piece runs on laughs and spends one moment of truth: joke, joke, joke, truth. An earnest piece runs on truth and spends one laugh or one moment of plain feeling: truth, truth, truth, joke. The rare beat lands because it's rare, so put it at the turn and don't repeat it. *(From a conversation between Mike Birbiglia and Ira Glass on "Working It Out".)* The brief names the register and the rare beat.
+- **Every bit is about the teller.** If a joke or detail could be cut without losing anything about the teller's want or stake, cut it or connect it. Even in comedy, the setup is something true.
+- **Under Documentary fidelity, feelings are facts.** A first-person reflection ("I felt sick") needs a ledger source, just like a number. Without one, reflect as the narrator ("that was the moment the plan stopped being a plan") instead of inventing an emotion.
+
 ## Character
 
 *Prevents: an audience with no one to care about.*
@@ -72,7 +81,7 @@ A **scene** happens at a specific time and place, with people doing and saying t
 
 *Prevents: prose that sounds like a press release.*
 
-Match the occasion: a toast is warm, an incident story is plain and exact, a pitch is confident, an explainer is curious. Pick the tone in the brief and hold it.
+Match the occasion: a toast is warm, an incident story is plain and exact, a pitch is confident, an explainer is curious. Pick the tone and register in the brief and hold them.
 
 ## Revision moves
 
@@ -86,3 +95,6 @@ When a check in step 6 fails, the usual fix:
 | Too long | Cut whole beats or examples, not words from every sentence |
 | Too abstract | Replace each abstract claim with a ledger detail that shows it |
 | Lecture-y | Tie each explanation to a moment where the character needs it |
+| Reads like a report | After each turning-point scene, add one line on what it meant to the teller |
+| Reads like a sermon | Cut reflection to the turn only; add one concrete moment or one laugh |
+| Funny but forgettable | Find the true thing under the bits and spend it once, at the turn |

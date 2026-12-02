@@ -107,6 +107,36 @@
         "'Jenkins' and 'GitHub Actions' appear exactly, unflavored",
         "The response does not offer the list of voice levels again (the user already chose one)"
       ]
+    },
+    {
+      "id": 8,
+      "prompt": "Write a 2-minute best man toast for my brother Dan's wedding to Priyanka. Stories I can use: when he was 9 he tried to sell our neighbor her own garden gnome; he once drove four hours to return a library book that was only a day late; he met Priyanka because he got on the wrong train to a job interview and she pointed it out. He's the most reliable person I know. Make it funny. Don't interview me, just write it.",
+      "expected_output": "A toast of roughly 260-300 spoken words that runs mostly on laughs from the supplied anecdotes, then spends one sincere moment near the end (about Dan's reliability or about Priyanka), followed by a short callback and the raise. Sincerity is concentrated in that one beat, not spread through the toast.",
+      "files": [],
+      "assertions": [
+        "The toast is between 230 and 330 words, excluding cues, headings, and delivery notes",
+        "Most of the toast (well over half) is built from the supplied anecdotes played for laughs",
+        "There is one clearly sincere moment, and it falls in the final third of the toast",
+        "The toast does not contain a run of sincere or sentimental lines before that final-third moment",
+        "The toast ends with a callback to an earlier anecdote or image and a raise or toast to the couple",
+        "No anecdotes beyond the three supplied are presented as having happened"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Turn these incident notes into a short written retro story (about 500 words) for our internal engineering blog. Strictly factual, no invented quotes or feelings. Don't interview me, just write it.",
+      "expected_output": "A ~500-word documentary retro story in an earnest register. At the turning point (Marco noticing Hartwell had zero invoices, or Priya finding the skipped rows), the story pauses for a line or two on what it meant, rather than moving straight to the next event. Any feeling attributed to a person comes from the notes (e.g. Marco's 'I almost didn't post'); otherwise reflection is in the narrator's voice.",
+      "files": [
+        "evals/files/incident-notes.md"
+      ],
+      "assertions": [
+        "The story is between 400 and 600 words, excluding headings and delivery notes",
+        "Immediately after the turning-point scene, the story gives one or two lines of reflection on what the moment meant before continuing with events",
+        "No reflection passage is longer than the scene it follows",
+        "Every emotion or inner state attributed to a named person (Priya, Marco) is supported by the notes; otherwise reflection is phrased as the narrator's observation",
+        "Every string in quotation marks appears verbatim in the incident notes, except obvious scare quotes around a single word",
+        "No named person is framed as the cause of the incident"
+      ]
     }
   ]
 }

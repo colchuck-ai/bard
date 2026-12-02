@@ -4,7 +4,7 @@ How to collect a story's raw material. Load this before the first interview roun
 
 ## Interview principles
 
-- **Ask for scenes, not opinions.** "Walk me through the moment you realized…" yields a story; "What did you learn?" yields a platitude. Get the moment first; meaning comes later.
+- **Ask for scenes, not opinions.** "Walk me through the moment you realized…" yields a story; "What did you learn?" yields a platitude. Get the moment first; meaning comes later. Once you have the moment, ask "how did you feel about it, right then?", not "what did you learn?"
 - **Ask what they expected.** "What did you think would happen?" exposes the gap between expectation and reality, which is where tension lives.
 - **Follow the energy.** When an answer gets specific, emotional, or funny, the next question goes there, not to the next item on your list.
 - **Probe for specifics.** When you hear "it was slow", ask "how slow? what did it look like?" When you hear "people were upset", ask "who, and what did they say?" Get numbers, names (and how to spell them), times, places, and artifacts such as the error message, the whiteboard, or the Slack thread.
@@ -38,6 +38,8 @@ Each round is 3–5 questions. Pick from the bank below and skip what you alread
 
 **Round 4: Meaning**
 - What surprised you most?
+- What's the story under the story: the part this is really about?
+- (Funny material) What's the true thing under this bit?
 - What do people most often get wrong about this?
 - If you could tell your past self one thing at the start, what would it be?
 - Why does this matter to *this* audience specifically?

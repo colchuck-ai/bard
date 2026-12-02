@@ -88,6 +88,7 @@ Read [references/craft.md](references/craft.md) for technique. The rules most of
 - **Dramatize the turning points as scenes** (a specific time, place, person, and action) and summarize the connective tissue.
 - **Use the ledger's specifics.** One real detail beats five adjectives.
 - **Put the lesson at the turn**, where the character learns it, so the audience learns it at the same moment. Don't append a list of morals.
+- **Alternate plot and feeling.** After a turning-point scene, give a line or two on what it meant, then move on. Spend the brief's rare beat (the one truth in a funny piece, the one laugh or plain feeling in an earnest one) once, at the turn. See craft.md § Rhythm.
 
 ### 6. Critique and revise
 
@@ -99,6 +100,8 @@ Reread the draft as the audience and check each item. Revise until all pass.
 - [ ] Every beat follows from the previous one ("but" or "therefore", never "and then";
       Kishōtenketsu's twist beat is the deliberate exception)
 - [ ] The turning point is a scene, not a summary
+- [ ] Each turning-point scene is followed by what it meant, in a line or two
+- [ ] The rare beat named in the brief appears once, at the turn
 - [ ] One takeaway, landing at the turn and stated plainly once near the end
       (spoken pieces: also state it plainly at the turn)
 - [ ] No jargon this audience doesn't share; anything needed is explained at the moment of need

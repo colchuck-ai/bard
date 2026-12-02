@@ -7,6 +7,7 @@
 - **Length:** <words or minutes>
 - **Takeaway:** After this, the audience will <know / feel / do> ___.
 - **Fidelity:** <Documentary | Dramatized | Invented>, plus any constraints (names to avoid, confidentiality)
+- **Tone and register:** <tone, e.g. warm, plain, confident>; register <funny | earnest | mixed>. Rare beat: <the one truth, or the one laugh or plain feeling>, placed at <beat>
 
 ## Story (required)
 
